@@ -12,6 +12,15 @@ Comment Cleaner scans your frontend project, classifies every comment it finds (
   ▒ ▓███▀ ░░██████▒░▒████▒▓█   ▓██▒▒██░   ▓██░
         C O M M E N T   C L E A N E R
 ```
+# Preview
+<p align="center">
+  <img 
+    width="100%" 
+    height="auto" 
+    alt="image" 
+    src="https://github.com/user-attachments/assets/b53a3606-2535-4d24-8d99-370ebc5a8913" 
+  />
+</p>
 
 ## Why this exists
 
