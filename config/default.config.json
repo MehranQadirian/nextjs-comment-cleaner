@@ -1,0 +1,50 @@
+{
+  "extensions": [".js", ".jsx", ".ts", ".tsx", ".mjs", ".cjs"],
+  "ignoreDirs": [
+    "node_modules", ".next", ".git", "out", "dist", "build",
+    "coverage", ".turbo", ".vercel", "public", ".cache"
+  ],
+  "respectGitignore": true,
+  "maxFileSizeKb": 2000,
+  "protectedPatterns": [
+    "eslint-disable",
+    "eslint-enable",
+    "@ts-ignore",
+    "@ts-expect-error",
+    "@ts-nocheck",
+    "@ts-check",
+    "prettier-ignore",
+    "istanbul ignore",
+    "webpackChunkName",
+    "webpackPreload",
+    "webpackPrefetch",
+    "webpackIgnore",
+    "webpackMode",
+    "@preserve",
+    "@license",
+    "@copyright",
+    "SPDX-License-Identifier",
+    "^#!",
+    "c8 ignore",
+    "v8 ignore",
+    "type-coverage:ignore",
+    "@jsxImportSource",
+    "@type\\s",
+    "@ts-",
+    "tslint:",
+    "region\\b",
+    "endregion\\b"
+  ],
+  "todoPatterns": ["TODO", "FIXME", "HACK", "NOTE", "XXX", "BUG", "OPTIMIZE"],
+  "deadCodeHints": [
+    "^(import|export)\\s",
+    "^(const|let|var)\\s.+=",
+    "^(function|class)\\s",
+    "^(if|for|while|switch)\\s*\\(",
+    "^return\\b",
+    "console\\.(log|warn|error|debug)\\(",
+    "^</?[A-Za-z]",
+    "=>\\s*\\{?",
+    ";\\s*$"
+  ]
+}

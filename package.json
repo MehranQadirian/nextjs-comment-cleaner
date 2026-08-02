@@ -1,0 +1,23 @@
+{
+  "name": "nextjs-comment-cleaner",
+  "version": "1.0.0",
+  "description": "Safe, interactive, AST-based comment cleaning tool for Next.js / React / TypeScript frontend projects — with backup, revert, and dry-run safety by default.",
+  "license": "MIT",
+  "bin": {
+    "comment-cleaner": "./bin/cleaner.js"
+  },
+  "main": "src/core/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node bin/cleaner.js",
+    "clean": "node bin/cleaner.js clean",
+    "revert": "node bin/cleaner.js revert",
+    "list": "node bin/cleaner.js list"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.25.0"
+  }
+}
