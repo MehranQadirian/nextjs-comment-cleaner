@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.npmjs.com/package/comment-cleaner"><img src="https://img.shields.io/npm/v/comment-cleaner" alt="npm version" /></a>
+  <a href="https://www.npmjs.com/package/comment-cleaner"><img src="https://img.shields.io/npm/dt/comment-cleaner" alt="npm downloads" /></a>
+  <a href="https://github.com/MehranQadirian/comment-cleaner/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MehranQadirian/comment-cleaner" alt="license" /></a>
+  <a href="https://github.com/MehranQadirian/comment-cleaner/stargazers"><img src="https://img.shields.io/github/stars/MehranQadirian/comment-cleaner" alt="stars" /></a>
+</p>
 # Comment Cleaner
 
 **A safe, interactive, AST-based comment removal tool for Next.js, React, and TypeScript codebases.**
@@ -52,8 +58,8 @@ Stripping comments from a JS/TS codebase with regex is dangerous — it's very e
 ## Installation
 
 ```bash
-git clone https://github.com/mehranqadirian/nextjs-comment-cleaner.git
-cd nextjs-comment-cleaner
+git clone https://github.com/mehranqadirian/comment-cleaner.git
+cd comment-cleaner
 npm install
 ```
 
